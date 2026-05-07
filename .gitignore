@@ -1,2 +1,20 @@
 # Google App Engine generated folder
 appengine-generated/
+
+# Dependencies
+node_modules/
+backend/node_modules/
+frontend/node_modules/
+
+# Database
+backend/data/
+
+# Environment variables
+backend/.env
+
+# Build output
+frontend/build/
+
+# OS
+.DS_Store
+*.log
