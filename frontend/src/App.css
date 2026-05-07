@@ -67,6 +67,7 @@
 }
 .status-indicator { display: flex; align-items: center; gap: 8px; color: #aebac1; font-size: 13px; }
 .status-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--wa-green); display: inline-block; }
+.status-dot.disconnected { background: #ff4444; }
 
 /* ---- MAIN ---- */
 .main-content { flex: 1; overflow: hidden; display: flex; flex-direction: column; }
